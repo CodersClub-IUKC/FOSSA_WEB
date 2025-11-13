@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact — FOSSA | Islamic University in Uganda</title>
+  <meta name="description" content="Contact FOSSA at IUIU or join the association." />
+  <link rel="icon" href="images/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <meta name="theme-color" content="#0b0b0f" />
+  <meta name="robots" content="index,follow" />
+  <meta property="og:site_name" content="FOSSA — Islamic University in Uganda" />
+  <meta property="og:image" content="images/favicon.svg" />
+  <meta name="twitter:card" content="summary_large_image" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container navbar">
+    <a class="logo" href="index.html"><img src="images/logo/fossalogo.png" alt="FOSSA IUIU logo"> FOSSA <span>IUIU</span></a>
+    <div class="nav-spacer"></div>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+    <button class="theme-toggle" aria-pressed="false" title="Toggle light/dark">🌙</button>
+      <nav id="primary-nav" aria-label="Primary">
+      <ul class="nav-list">
+        <li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li>
+        <li><a href="leadership.html">Leadership</a></li><li><a href="courses.html">Courses</a></li>
+        <li><a href="events.html">Events</a></li><li><a href="resources.html">Resources</a></li>
+        <li><a href="gallery.html">Gallery</a></li><li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="container">
+  <section class="section" id="join">
+    <div class="section-header">
+      <div class="kicker">Contact</div>
+      <h1 class="m-0">Get in Touch / Join FOSSA</h1>
+      <p class="lead">Use the form below to reach us. For joining, select the appropriate course.</p>
+    </div>
+
+    <div class="card reveal">
+      <!-- Replace action with your Formspree endpoint -->
+      <form action="https://formspree.io/f/your-id" method="POST">
+        <div class="form-grid">
+          <div>
+            <label for="name">Full Name</label>
+            <input class="input" id="name" name="name" type="text" required />
+          </div>
+          <div>
+            <label for="email">Email</label>
+            <input class="input" id="email" name="email" type="email" required />
+          </div>
+          <div class="full">
+            <label for="course">Course / Program</label>
+            <select class="select" id="course" name="course" required>
+              <option value="">Select course</option>
+              <option>BSc Education</option>
+              <option>BSc (Hons)</option>
+              <option>Diploma — Example</option>
+              <option>Certificate — Example</option>
+              <option>MSc — Example</option>
+            </select>
+          </div>
+          <div class="full">
+            <label for="message">Message</label>
+            <textarea class="textarea" id="message" name="message" required placeholder="How can we help?"></textarea>
+          </div>
+        </div>
+        <div class="mt-4">
+          <button class="btn btn-yellow" type="submit">Send Message</button>
+          <a class="btn btn-outline" href="mailto:fossa@iuiu.ac.ug">Email Us</a>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="grid grid-3">
+      <div class="card reveal">
+        <h3>Email</h3>
+        <p><a href="mailto:fossa@iuiu.ac.ug">FOSSA (Association): fossa@iuiu.ac.ug</a><br/><a href="mailto:fos@iuiu.ac.ug">Faculty Admin (FOS): fos@iuiu.ac.ug</a><br/><a href="mailto:dean.fos@iuiu.ac.ug">Dean, Faculty of Science: dean.fos@iuiu.ac.ug</a></p>
+      </div>
+      <div class="card reveal">
+        <h3>Instagram</h3>
+        <p><a href="https://instagram.com/" target="_blank" rel="noopener">@fossa_iuiu</a></p>
+      </div>
+      <div class="card reveal">
+        <h3>WhatsApp</h3>
+        <p><a href="https://wa.me/" target="_blank" rel="noopener">Join our community</a></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>&copy; <span id="year"></span> FOSSA, Islamic University in Uganda.</div>
+    <div class="footer-social">
+      <a href="mailto:fossa@iuiu.ac.ug">Email</a>
+      <a href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://wa.me/" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+  </div>
+</footer>
+<script src="js/main.js" defer></script>
+
+  <a class="floating-whatsapp" href="https://wa.me/" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><img src="images/whatsapp.svg" alt="" aria-hidden="true" width="28" height="28"/></a>
+</body>
+</html>
